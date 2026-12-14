@@ -1,0 +1,6 @@
+{
+  "name": "विजय मीडिया",
+  "description": "विजय मीडिया - एक आधुनिक सोशल मीडिया ऐप जहाँ आप विचार, फ़ोटो और पल साझा कर सकते हैं।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
